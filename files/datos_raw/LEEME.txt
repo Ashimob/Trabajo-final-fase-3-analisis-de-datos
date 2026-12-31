@@ -1,1 +1,1 @@
-Colocar aquí los microdatos originales de la ENAHO 2024 (módulos 100, 300 y Sumaria) y el script de limpieza de la Fase 1 en scripts/.
+no nos dejo subir lo que es enaho01a-2024-300.dta y enaho01-2024-100.dta
